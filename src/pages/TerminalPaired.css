@@ -1,0 +1,242 @@
+.terminal-paired-content {
+  --background: #f5f7fa;
+  background: #f5f7fa;
+}
+
+.paired-wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.paired-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 28px 28px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Success Icon */
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #10b981;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  font-size: 40px;
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+}
+
+/* Title */
+.paired-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.paired-subtitle {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+/* Terminal Info */
+.terminal-info {
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.info-item:last-child {
+  margin-bottom: 0;
+}
+
+.info-item ion-icon {
+  width: 20px;
+  height: 20px;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-content label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.info-content span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.status-active {
+  color: #10b981 !important;
+}
+
+/* Continue Button */
+.continue-button {
+  --background: linear-gradient(135deg, #10b981, #059669, #047857);
+  --background-hover: linear-gradient(135deg, #059669, #047857, #065f46);
+  --border-radius: 16px;
+  height: 56px;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3), 0 0 0 3px rgba(16, 185, 129, 0.1);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 20px;
+  border: 2px solid transparent;
+}
+
+.continue-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.6s ease;
+}
+
+.continue-button:hover::before {
+  left: 100%;
+}
+
+.continue-button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 35px rgba(16, 185, 129, 0.4), 0 0 0 4px rgba(16, 185, 129, 0.2);
+  border-color: rgba(16, 185, 129, 0.2);
+}
+
+.continue-button:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3), 0 0 0 2px rgba(16, 185, 129, 0.15);
+}
+
+.continue-button::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent);
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+/* Settings */
+.paired-settings {
+  text-align: center;
+}
+
+.settings-link {
+  background: none;
+  border: none;
+  color: #6b7280;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.settings-link:hover {
+  color: #374151;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .paired-wrapper {
+    padding: 16px;
+  }
+  
+  .paired-card {
+    padding: 24px 20px 20px;
+  }
+  
+  .success-icon {
+    width: 64px;
+    height: 64px;
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+  
+  .paired-title {
+    font-size: 24px;
+  }
+  
+  .paired-subtitle {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+  
+  .info-item {
+    padding: 12px;
+    gap: 12px;
+  }
+  
+  .info-item ion-icon {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .info-content label {
+    font-size: 11px;
+  }
+  
+  .info-content span {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 768px) {
+  .paired-card {
+    padding: 40px 32px 32px;
+  }
+  
+  .success-icon {
+    width: 96px;
+    height: 96px;
+    font-size: 48px;
+  }
+  
+  .paired-title {
+    font-size: 32px;
+  }
+  
+  .paired-subtitle {
+    font-size: 18px;
+  }
+}

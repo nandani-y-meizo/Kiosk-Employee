@@ -1,0 +1,105 @@
+.pair-page {
+  --background: #f5f7fa;
+  background: #f5f7fa;
+}
+
+.pair-wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.pair-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 28px 28px;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon */
+.pair-icon {
+  width: 64px;
+  height: 64px;
+  background: #e0f2f1;
+  color: #0ea5a4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  font-size: 28px;
+}
+
+/* Title */
+.pair-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.pair-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 28px;
+}
+
+/* Input */
+.pair-input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.pair-input-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.pair-input {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --padding-top: 14px;
+  --padding-bottom: 14px;
+  border-radius: 12px;
+  border: 2px solid #14b8a6;
+  font-size: 18px;
+  letter-spacing: 4px;
+  text-align: center;
+}
+
+.pair-help {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Button */
+.pair-button {
+  --background: #8dd3c7;
+  --background-hover: #5ec2b6;
+  --border-radius: 12px;
+  height: 48px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Back link */
+.pair-back {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #0ea5a4;
+  cursor: pointer;
+}
